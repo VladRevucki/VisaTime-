@@ -1,0 +1,102 @@
+@import '../../../shared/styles/variables.scss';
+@import '../../../shared/styles/mixin.scss';
+
+.footer {
+  background: $navy-950;
+  color: #c9d8e8;
+  margin-top: auto;
+}
+
+.container {
+  @include container;
+  padding-top: 35px;
+  padding-bottom: 20px;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 44px;
+  padding-bottom: 40px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  font-family: $font-display;
+  font-size: $font-size-xxl;
+  color: $white;
+  margin-bottom: 16px;
+}
+
+.logoIcon {
+  @include flex-center;
+  height: 60px;
+  border-radius: 15px;
+}
+
+.brand p {
+  max-width: 360px;
+  font-size: $font-size-md;
+  color: #9db3c9;
+}
+
+.nav,
+.contacts {
+  h3 {
+    margin-bottom: 16px;
+    font-size: $font-size-xs;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $white;
+  }
+
+  a,
+  p {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 5px 0;
+    font-size: $font-size-md;
+    color: #b8cbdf;
+    transition: color $transition;
+  }
+
+  a:hover {
+    color: $gold;
+  }
+
+  svg {
+    flex-shrink: 0;
+    color: $accent;
+  }
+}
+
+.bottom {
+  @include flex-between;
+  gap: 16px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: $font-size-xs;
+  color: #8ea5bc;
+}
+
+@include respond-to(tablet) {
+  .top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@include respond-to(mobile) {
+  .top {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
