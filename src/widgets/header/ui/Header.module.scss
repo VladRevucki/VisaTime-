@@ -137,8 +137,7 @@
 }
 
 .dropdownList {
-  display: flex;
-  flex-direction: column;
+  @include flex-column;
   gap: 4px;
 }
 
@@ -276,8 +275,7 @@
 }
 
 .mobileNav {
-  display: flex;
-  flex-direction: column;
+  @include flex-column;
   gap: 4px;
   margin-bottom: 24px;
 

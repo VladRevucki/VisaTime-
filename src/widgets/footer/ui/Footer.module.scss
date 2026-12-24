@@ -33,7 +33,7 @@
 .logoIcon {
   @include flex-center;
   height: 60px;
-  border-radius: 15px;
+  border-radius: $radius-sm;
 }
 
 .brand p {

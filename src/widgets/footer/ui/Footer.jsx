@@ -48,7 +48,7 @@ function Footer() {
               <FiMail aria-hidden="true" /> hello@visatime.by
             </a>
             <p>
-              <FiMapPin aria-hidden="true" /> г. Минск, ул. Немига, 12, офис 305
+              <FiMapPin aria-hidden="true" /> г. Минск, ул. Немига, 122, офис 305
             </p>
             <p>
               <FiClock aria-hidden="true" /> Пн–Пт: 9:00–19:00
