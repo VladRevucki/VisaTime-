@@ -1,0 +1,127 @@
+@import '../../../shared/styles/variables.scss';
+@import '../../../shared/styles/mixin.scss';
+
+.section {
+  padding: 30px 0 50px;
+  scroll-margin-top: 90px;
+}
+
+.container {
+  @include container;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.intro {
+  @include flex-column;
+  gap: 16px
+}
+
+.tag {
+  @include tag;
+  width: max-content;
+}
+
+.title {
+  @include section-title;
+}
+
+.lead {
+  font-size: $font-size-lg;
+  color: $text-soft;
+  text-align: justify;
+  margin-bottom: 16px;
+}
+
+.askLink {
+  display: inline-flex;
+  width: max-content;
+  font-weight: 800;
+  color: $accent-dark;
+  border-bottom: 2px solid $gold;
+  padding-bottom: 4px;
+  transition: color $transition;
+
+  &:hover {
+    color: $navy-900;
+  }
+}
+
+.list {
+  @include flex-column;
+  gap: 16px;
+}
+
+.item {
+  @include card;
+  border-radius: $radius-md;
+  overflow: hidden;
+  transition: border-color $transition, box-shadow $transition;
+}
+
+.itemOpen {
+  border-color: $border-dark;
+  box-shadow: $shadow-md;
+}
+
+.questionWrap {
+  margin: 0;
+}
+
+.question {
+  @include flex-between;
+  gap: 16px;
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  font-size: $font-size-lg;
+  font-weight: 800;
+  color: $navy-900;
+  line-height: 1.4;
+  transition: color $transition;
+
+  &:hover {
+    color: $accent-dark;
+  }
+}
+
+.icon {
+  @include flex-center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: $radius-half;
+  background: rgba($accent, 0.13);
+  color: $accent-dark;
+  font-size: $font-size-xl;
+}
+
+.itemOpen .icon {
+  background: $accent;
+  color: $white;
+}
+
+.answer {
+  padding: 0 22px 22px;
+  color: $text-soft;
+  font-size: $font-size-md;
+  line-height: 1.7;
+}
+
+@include respond-to(tablet) {
+  .section {
+    padding: 20px 0 40px;
+  }
+
+  .layout {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
