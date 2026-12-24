@@ -1,0 +1,45 @@
+@import '../../styles/variables.scss';
+@import '../../styles/mixin.scss';
+
+.loader {
+  min-height: 420px;
+  @include flex-column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 80px 20px;
+  color: $muted;
+  font-weight: 700;
+
+  p {
+    font-size: $font-size-md;
+  }
+}
+
+.spinner {
+  width: 52px;
+  height: 52px;
+  border-radius: $radius-half;
+  border: 5px solid $border;
+  border-top-color: $accent;
+  border-right-color: $blue;
+  animation: spin 0.8s linear infinite;
+}
+
+.smallSpinner {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  border-radius: $radius-half;
+  border: 2.5px solid rgba(255, 255, 255, 0.35);
+  border-top-color: $white;
+  animation: spin 0.7s linear infinite;
+  vertical-align: middle;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
