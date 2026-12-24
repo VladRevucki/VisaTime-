@@ -1,0 +1,153 @@
+@import '../../../shared/styles/variables.scss';
+@import '../../../shared/styles/mixin.scss';
+
+.section {
+  padding: 30px 0 50px;
+  background: linear-gradient(180deg, $white, $bg-soft);
+  border-top: 1px solid $border;
+  border-bottom: 1px solid $border;
+  scroll-margin-top: 84px;
+}
+
+.container {
+  @include container;
+}
+
+.header {
+  @include flex-column;
+  gap: 16px;
+  max-width: 720px;
+  margin-bottom: 20px;
+}
+
+.tag {
+  @include tag;
+  width: max-content;
+}
+
+.title {
+  @include section-title;
+}
+
+.lead {
+  font-size: $font-size-md;
+  color: $text-soft;
+  text-align: justify;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.item {
+  position: relative;
+}
+
+.card {
+  @include card;
+  @include flex-column;
+  gap: 16px;
+  height: 100%;
+  padding: 26px;
+  cursor: pointer;
+  transition: transform $transition, box-shadow $transition;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: $shadow-md;
+  }
+}
+
+.cardHead {
+  @include flex-between;
+}
+
+.icon {
+  @include flex-center;
+  width: 52px;
+  height: 52px;
+  border-radius: $radius-sm;
+  background: linear-gradient(135deg, $navy-800, $navy-950);
+  color: $gold;
+  font-size: $font-size-xxxl;
+}
+
+.number {
+  font-family: $font-display;
+  font-size: $font-size-xxxl;
+  font-weight: 700;
+  color: rgba($navy-900, 0.12);
+}
+
+.stepTitle {
+  font-size: $font-size-xxl;
+  font-weight: 800;
+  color: $navy-900;
+}
+
+.stepText {
+  font-size: $font-size-sm;
+  line-height: 1.65;
+  color: $text-soft;
+}
+
+.arrow {
+  position: absolute;
+  top: 44px;
+  right: -19px;
+  z-index: 2;
+  @include flex-center;
+  width: 32px;
+  height: 32px;
+  border-radius: $radius-half;
+  background: $accent;
+  color: $white;
+  font-size: $font-size-xs;
+  box-shadow: $shadow-accent;
+}
+
+.ctaWrap {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 16px 28px;
+  border-radius: $radius-full;
+  background: $navy-900;
+  color: $white;
+  font-weight: 800;
+  transition: background $transition, transform $transition;
+
+  &:hover {
+    background: $navy-700;
+    transform: translateY(-2px);
+  }
+}
+
+@include respond-to(desktop-sm) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .arrow {
+    display: none;
+  }
+}
+
+@include respond-to(tablet) {
+  .section {
+    padding: 20px 0 40px;
+  }
+}
+
+@include respond-to(mobile) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
