@@ -1,0 +1,234 @@
+@import '../../../shared/styles/variables.scss';
+@import '../../../shared/styles/mixin.scss';
+
+.page {
+  display: block;
+}
+
+.section {
+  padding: 30px 0 50px;
+}
+
+.container {
+  @include container;
+}
+
+.tag {
+  @include tag;
+  margin-bottom: 16px;
+}
+
+.title {
+  @include section-title;
+  font-size: $font-size-heading-1;
+  margin-bottom: 16px;
+}
+
+.lead {
+  max-width: 740px;
+  font-size: $font-size-lg;
+  color: $text-soft;
+  margin-bottom: 20px;
+}
+
+.tabs {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 6px;
+  margin-bottom: 16px;
+  background: $white;
+  border: 1px solid $border;
+  border-radius: $radius-full;
+  box-shadow: $shadow-sm;
+}
+
+.tab {
+  padding: 12px 22px;
+  border: 0;
+  border-radius: $radius-full;
+  background: transparent;
+  color: $text-soft;
+  font-weight: 800;
+  font-size: $font-size-md;
+  transition: background $transition, color $transition;
+
+  &:hover {
+    background: $bg-soft;
+    color: $navy-900;
+  }
+}
+
+.tabActive {
+  background: $navy-900;
+  color: $white;
+
+  &:hover {
+    background: $navy-800;
+    color: $white;
+  }
+}
+
+.count {
+  padding: 0 6px;
+  margin-bottom: 16px;
+  font-size: $font-size-sm;
+  font-weight: 700;
+  color: $muted;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.cardLink {
+  display: block;
+  border-radius: $radius-lg;
+}
+
+.card {
+  @include card;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 26px;
+  transition: transform $transition, box-shadow $transition, border-color $transition;
+
+  .cardLink:hover & {
+    transform: translateY(-5px);
+    box-shadow: $shadow-md;
+    border-color: $border-dark;
+  }
+}
+
+.cardTop {
+  @include flex-between;
+  margin-bottom: 14px;
+}
+
+.category {
+  padding: 6px 12px;
+  border-radius: $radius-full;
+  background: $bg-soft;
+  color: $navy-700;
+  font-size: $font-size-xxs;
+  font-weight: 800;
+}
+
+.pin {
+  color: $accent-dark;
+  font-size: $font-size-xxl;
+}
+
+.country {
+  font-size: $font-size-heading-3;
+  font-weight: 800;
+  color: $navy-900;
+  margin-bottom: 10px;
+}
+
+.description {
+  @include line-clamp(3);
+  font-size: $font-size-md;
+  line-height: 1.6;
+  color: $text-soft;
+  margin-bottom: 16px;
+}
+
+.priceLabel {
+  font-size: $font-size-xxs;
+  font-weight: 700;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: $muted;
+}
+
+.price {
+  font-family: $font-display;
+  font-size: $font-size-xxxl;
+  font-weight: 700;
+  color: $accent-dark;
+  margin-bottom: 14px;
+}
+
+.terms {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  margin-bottom: 14px;
+  font-size: $font-size-sm;
+  color: $text-soft;
+
+  li {
+    display: flex;
+    gap: 9px;
+    align-items: flex-start;
+  }
+
+  svg {
+    flex-shrink: 0;
+    margin-top: 4px;
+    color: $success;
+  }
+}
+
+.processing {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: auto;
+  margin-bottom: 18px;
+  padding-top: 14px;
+  border-top: 1px dashed $border;
+  font-size: $font-size-xs;
+  font-weight: 700;
+  color: $muted;
+
+  svg {
+    color: $blue;
+  }
+}
+
+.details {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  color: $accent-dark;
+
+  svg {
+    transition: transform $transition;
+  }
+
+  .cardLink:hover & svg {
+    transform: translateX(4px);
+  }
+}
+
+@include respond-to(desktop-sm) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@include respond-to(mobile) {
+  .section {
+    padding: 20px 0 40px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tabs {
+    display: flex;
+    width: 100%;
+  }
+
+  .tab {
+    flex: 1;
+    padding-inline: 8px;
+  }
+}
