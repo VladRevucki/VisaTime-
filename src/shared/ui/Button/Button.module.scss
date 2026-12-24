@@ -1,0 +1,33 @@
+@import '../../styles/variables.scss';
+@import '../../styles/mixin.scss';
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 26px;
+  border: 0;
+  border-radius: $radius-full;
+  background: linear-gradient(135deg, $accent, $accent-dark);
+  color: $white;
+  font-size: $font-size-md;
+  font-weight: 800;
+  line-height: 1;
+  box-shadow: $shadow-accent;
+  transition: transform $transition, box-shadow $transition, opacity $transition;
+
+  &:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 34px rgba(255, 106, 61, 0.42);
+  }
+
+  &:active:not(:disabled) {
+    transform: translateY(0);
+  }
+
+  &:disabled {
+    opacity: 0.65;
+    cursor: wait;
+  }
+}

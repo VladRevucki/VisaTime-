@@ -1,0 +1,33 @@
+@import '../../styles/variables.scss';
+@import '../../styles/mixin.scss';
+
+.buttonCustom {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 26px;
+  border: 2px solid rgba(255, 255, 255, 0.75);
+  border-radius: $radius-full;
+  background: rgba(255, 255, 255, 0.08);
+  color: $white;
+  font-size: $font-size-md;
+  font-weight: 800;
+  line-height: 1;
+  backdrop-filter: blur(6px);
+  transition: background $transition, border-color $transition, transform $transition;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.18);
+    border-color: $white;
+    transform: translateY(-2px);
+  }
+
+  svg {
+    transition: transform $transition;
+  }
+
+  &:hover svg {
+    transform: translateX(3px);
+  }
+}
