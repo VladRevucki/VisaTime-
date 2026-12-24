@@ -1,0 +1,59 @@
+$font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+$font-display: 'Unbounded', 'Manrope', system-ui, sans-serif;
+
+$font-size-xxxs: clamp(10px, 0.8vw, 12px);
+$font-size-xxs: clamp(12px, 1vw, 14px);
+$font-size-xs: clamp(13px, 1.2vw, 15px);
+$font-size-sm: clamp(14px, 1.4vw, 16px);
+$font-size-md: clamp(15px, 1.5vw, 17px);
+$font-size-lg: clamp(16px, 1.6vw, 18px);
+$font-size-xl: clamp(18px, 1.8vw, 20px);
+$font-size-xxl: clamp(20px, 2vw, 24px);
+$font-size-xxxl: clamp(24px, 2.5vw, 32px);
+
+$font-size-heading-1: clamp(32px, 4vw, 48px);
+$font-size-heading-2: clamp(24px, 3vw, 34px);
+$font-size-heading-3: clamp(22px, 3vw, 32px);
+$font-size-heading-4: clamp(28px, 4vw, 42px);
+$font-size-heading-5: clamp(26px, 3.5vw, 36px);
+$font-size-heading-6: clamp(20px, 3vw, 28px);
+$font-size-heading-7: clamp(24px, 3vw, 34px);
+
+$navy-950: #061a30;
+$navy-900: #0b2540;
+$navy-800: #103356;
+$navy-700: #16406b;
+$blue: #1f7ae0;
+$sky: #38bdf8;
+$accent: #ff6a3d;
+$accent-dark: #e6511f;
+$gold: #ffb020;
+$bg: #f4f7fb;
+$bg-soft: #eef3f9;
+$white: #ffffff;
+$text: #10243e;
+$text-soft: #3c526e;
+$muted: #6b7f98;
+$border: #dde7f1;
+$border-dark: #c9d8e8;
+$success: #149a52;
+$success-bg: #e7f7ee;
+$error: #d92d20;
+$error-bg: #fef1f0;
+
+$radius-sx: 12px;
+$radius-sm: 15px;
+$radius-md: 18px;
+$radius-lg: 26px;
+$radius-xl: 34px;
+$radius-half: 50%;
+$radius-full: 999px;
+
+$shadow-sm: 0 4px 18px rgba(11, 37, 64, 0.08);
+$shadow-md: 0 14px 38px rgba(11, 37, 64, 0.13);
+$shadow-lg: 0 26px 60px rgba(11, 37, 64, 0.18);
+$shadow-accent: 0 12px 28px rgba(255, 106, 61, 0.34);
+
+$container-width: 1220px;
+$header-height: 76px;
+$transition: 0.3s ease;
