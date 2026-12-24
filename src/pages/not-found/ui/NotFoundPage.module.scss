@@ -1,0 +1,63 @@
+@import '../../../shared/styles/variables.scss';
+@import '../../../shared/styles/mixin.scss';
+
+.section {
+  padding: 100px 0 120px;
+  text-align: center;
+}
+
+.container {
+  @include container;
+}
+
+.code {
+  display: block;
+  font-family: $font-display;
+  font-size: clamp(72px, 12vw, 128px);
+  line-height: 1;
+  font-weight: 700;
+  color: rgba($navy-900, 0.14);
+  margin-bottom: 18px;
+}
+
+.title {
+  @include section-title;
+  margin-bottom: 16px;
+}
+
+.text {
+  max-width: 540px;
+  margin: 0 auto 32px;
+  color: $text-soft;
+  font-size: $font-size-md;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 15px 26px;
+  border-radius: $radius-full;
+  background: linear-gradient(135deg, $accent, $accent-dark);
+  color: $white;
+  font-weight: 800;
+  box-shadow: $shadow-accent;
+}
+
+.ghost {
+  display: inline-flex;
+  align-items: center;
+  padding: 15px 26px;
+  border-radius: $radius-full;
+  border: 1.5px solid $border-dark;
+  background: $white;
+  color: $navy-900;
+  font-weight: 800;
+}
