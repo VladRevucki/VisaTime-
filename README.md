@@ -130,7 +130,7 @@ visatime111/
 1. **Склонируйте репозиторий** (или скопируйте папку проекта):
    ```bash
    git clone https://github.com/VladRevucki/VisaTime-.git
-   cd visatime111
+   cd VisaTime-
    ```
 
 2. **Установите зависимости**:
