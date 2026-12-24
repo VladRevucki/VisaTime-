@@ -90,8 +90,7 @@
 
 .card {
   @include card;
-  display: flex;
-  flex-direction: column;
+  @include flex-column;
   height: 100%;
   padding: 26px;
   transition: transform $transition, box-shadow $transition, border-color $transition;
@@ -154,8 +153,7 @@
 }
 
 .terms {
-  display: flex;
-  flex-direction: column;
+  @include flex-column;
   gap: 7px;
   margin-bottom: 14px;
   font-size: $font-size-sm;

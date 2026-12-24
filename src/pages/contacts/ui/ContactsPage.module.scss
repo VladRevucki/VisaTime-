@@ -39,8 +39,7 @@
 }
 
 .info {
-  display: flex;
-  flex-direction: column;
+  @include flex-column;
   gap: 16px;
 }
 

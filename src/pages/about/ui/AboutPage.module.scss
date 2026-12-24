@@ -57,8 +57,7 @@
 }
 
 .text {
-  display: flex;
-  flex-direction: column;
+  @include flex-column;
   gap: 16px;
 
   h2 {
@@ -75,8 +74,7 @@
 }
 
 .values {
-  display: flex;
-  flex-direction: column;
+  @include flex-column;
   gap: 12px;
   font-weight: 700;
   color: $navy-900;
@@ -152,8 +150,7 @@
 }
 
 .ctaButtons {
-  display: flex;
-  flex-direction: column;
+  @include flex-column;
   gap: 12px;
   flex-shrink: 0;
 }
